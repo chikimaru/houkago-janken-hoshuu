@@ -1,0 +1,13 @@
+text_id,context,japanese,english,chinese,description
+1,ui_start,はじめから,New Game,新游戏,タイトル画面・新規ゲーム
+2,ui_continue,つづきから,Continue,继续,タイトル画面・続きから
+3,ui_settings,設定,Settings,设置,設定メニュー
+4,ui_endings,エンディング集,Ending Collection,结局收藏,エンディング一覧
+5,ui_menu,メニュー,Menu,菜单,メニューボタン
+6,ui_save,セーブ,Save,保存,セーブ機能
+7,ui_load,ロード,Load,读取,ロード機能
+8,game_win,勝ち！,You Win!,胜利！,勝負結果
+9,game_lose,負け…,You Lose...,失败...,勝負結果
+10,game_draw,あいこ,Draw,平局,勝負結果
+11,status_remaining,残り勝負,Rounds Left,剩余回合,残り回数表示
+12,status_wins,勝利数,Wins,胜利次数,勝利回数表示

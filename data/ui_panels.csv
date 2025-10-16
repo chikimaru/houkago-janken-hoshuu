@@ -1,0 +1,7 @@
+panel_id,panel_name,position_x,position_y,width,height,opacity,z_index,background_color,border_style
+1,hud_top_bar,0,0,1000,60,0.9,100,#2C3E50,none
+2,dialogue_box,50,550,900,120,0.95,50,#34495E,2px solid #ECF0F1
+3,choice_panel,200,350,600,200,0.9,60,#2C3E50,1px solid #BDC3C7
+4,result_overlay,0,0,1000,700,0.8,200,#000000,none
+5,menu_panel,300,100,400,500,0.95,150,#34495E,2px solid #ECF0F1
+6,ending_text_box,100,400,800,200,0.95,100,#2C3E50,2px solid #ECF0F1

@@ -1,0 +1,107 @@
+/* タイトル画面スタイル */
+
+.title-screen {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, rgba(255, 107, 107, 0.3), rgba(255, 159, 64, 0.3));
+  z-index: 50;
+}
+
+.title-logo {
+  font-size: 48px;
+  font-weight: bold;
+  color: #ECF0F1;
+  text-shadow: 4px 4px 8px #2C3E50;
+  margin-bottom: 20px;
+  animation: title-glow 3s infinite;
+}
+
+.title-subtitle {
+  font-size: 20px;
+  color: #ECF0F1;
+  text-shadow: 2px 2px 4px #2C3E50;
+  margin-bottom: 60px;
+}
+
+.title-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.title-btn {
+  width: 250px;
+  height: 60px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ECF0F1;
+  background: linear-gradient(135deg, #3498DB, #2980B9);
+  border: 2px solid #ECF0F1;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.title-btn:hover {
+  background: linear-gradient(135deg, #5DADE2, #3498DB);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+.title-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* メニューパネル */
+.menu-panel {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  background: rgba(52, 73, 94, 0.95);
+  border: 2px solid #ECF0F1;
+  border-radius: 10px;
+  padding: 30px;
+  z-index: 200;
+}
+
+.menu-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ECF0F1;
+  text-align: center;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px #000;
+}
+
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.menu-btn {
+  width: 100%;
+  height: 50px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #ECF0F1;
+  background: linear-gradient(135deg, #34495E, #2C3E50);
+  border: 2px solid #ECF0F1;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.menu-btn:hover {
+  background: linear-gradient(135deg, #4A5F7F, #34495E);
+  transform: scale(1.05);
+}

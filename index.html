@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>放課後ジャンケン補習</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/title-screen.css">
+  <link rel="stylesheet" href="styles/dialogue.css">
+  <link rel="stylesheet" href="styles/janken.css">
+  <link rel="stylesheet" href="styles/ending.css">
+  <link rel="stylesheet" href="styles/animations.css">
+</head>
+<body>
+  <!-- メインゲームコンテナ -->
+  <div id="game-container">
+    <!-- 背景レイヤー -->
+    <div id="background" class="background-layer"></div>
+
+    <!-- パーティクルレイヤー -->
+    <canvas id="particle-canvas" class="particle-layer" width="1280" height="720"></canvas>
+
+    <!-- キャラクターレイヤー -->
+    <div id="character-layer">
+      <img id="heroine-sprite" class="heroine-sprite hidden" src="" alt="ヒロイン">
+      <img id="protagonist-silhouette" class="protagonist-silhouette hidden" src="" alt="主人公">
+    </div>
+
+    <!-- UIレイヤー -->
+    <div id="ui-layer">
+      <!-- HUD -->
+      <div id="hud" class="hud hidden">
+        <div class="win-counter">
+          勝利数: <span id="win-stars"></span>
+        </div>
+        <div class="round-counter">
+          残り勝負: <span id="remaining-rounds">5</span>回
+        </div>
+        <button id="menu-btn" class="icon-btn">
+          <span>☰</span>
+        </button>
+      </div>
+
+      <!-- タイトル画面 -->
+      <div id="title-screen" class="title-screen">
+        <div class="title-logo">放課後ジャンケン補習</div>
+        <div class="title-subtitle">〜勝てば教えてもらえる、負けたら自力で解く〜</div>
+        <div class="title-menu">
+          <button id="btn-start" class="title-btn">はじめから</button>
+          <button id="btn-continue" class="title-btn">つづきから</button>
+          <button id="btn-settings" class="title-btn">設定</button>
+          <button id="btn-endings" class="title-btn">エンディング集</button>
+        </div>
+      </div>
+
+      <!-- 会話ボックス -->
+      <div id="dialogue-box" class="dialogue-box hidden">
+        <div class="character-name" id="character-name"></div>
+        <div class="dialogue-text" id="dialogue-text"></div>
+        <div class="dialogue-controls">
+          <button id="auto-btn" class="control-btn" title="自動送り">
+            <span>AUTO</span>
+          </button>
+          <button id="skip-btn" class="control-btn" title="スキップ">
+            <span>SKIP</span>
+          </button>
+          <button id="log-btn" class="control-btn" title="ログ">
+            <span>LOG</span>
+          </button>
+        </div>
+        <div class="advance-indicator">▼ クリックで次へ</div>
+      </div>
+
+      <!-- ジャンケン選択UI -->
+      <div id="janken-ui" class="janken-ui hidden">
+        <div class="janken-prompt">さあ、勝負だよ！</div>
+        <div class="janken-ai-hand" id="janken-ai-hand">
+          <div class="hand-placeholder">？？？</div>
+        </div>
+        <div class="janken-choices">
+          <button class="btn-janken" data-choice="rock" aria-label="グーを選択">
+            <div class="janken-hand">✊</div>
+            <div class="janken-label">グー</div>
+          </button>
+          <button class="btn-janken" data-choice="scissors" aria-label="チョキを選択">
+            <div class="janken-hand">✌️</div>
+            <div class="janken-label">チョキ</div>
+          </button>
+          <button class="btn-janken" data-choice="paper" aria-label="パーを選択">
+            <div class="janken-hand">✋</div>
+            <div class="janken-label">パー</div>
+          </button>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- 結果表示オーバーレイ -->
+      <div id="result-overlay" class="result-overlay hidden">
+        <div class="result-text" id="result-text"></div>
+        <div class="result-hands" id="result-hands">
+          <div class="result-hand player">
+            <div class="hand-label">あなた</div>
+            <div class="hand-icon" id="player-hand"></div>
+          </div>
+          <div class="vs-text">VS</div>
+          <div class="result-hand ai">
+            <div class="hand-label">明日香</div>
+            <div class="hand-icon" id="ai-hand"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- エンディング画面 -->
+      <div id="ending-screen" class="ending-screen hidden">
+        <div class="ending-title" id="ending-title"></div>
+        <div class="ending-cg-container">
+          <img id="ending-cg" class="ending-cg" src="" alt="エンディングCG">
+        </div>
+        <div class="ending-text-box" id="ending-text-box"></div>
+        <div class="ending-buttons">
+          <button id="btn-title-return" class="ending-btn">タイトルに戻る</button>
+          <button id="btn-ending-collection" class="ending-btn">エンディング集</button>
+          <button id="btn-replay" class="ending-btn">もう一度</button>
+        </div>
+      </div>
+
+      <!-- メニューパネル -->
+      <div id="menu-panel" class="menu-panel hidden">
+        <div class="menu-title">メニュー</div>
+        <div class="menu-buttons">
+          <button id="menu-continue" class="menu-btn">続ける</button>
+          <button id="menu-save" class="menu-btn">セーブ</button>
+          <button id="menu-load" class="menu-btn">ロード</button>
+          <button id="menu-settings" class="menu-btn">設定</button>
+          <button id="menu-title" class="menu-btn">タイトルへ</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- スクリプト -->
+  <script src="scripts/csv-parser.js"></script>
+  <script src="scripts/particle-system.js"></script>
+  <script src="scripts/auto-save-manager.js"></script>
+  <script src="scripts/game-engine.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>

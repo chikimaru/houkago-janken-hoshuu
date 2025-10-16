@@ -1,0 +1,11 @@
+element_id,element_name,element_type,image_normal,image_hover,image_pressed,position_x,position_y,width,height,z_index
+1,btn_start,button,btn_start_normal.png,btn_start_hover.png,btn_start_pressed.png,400,300,200,60,10
+2,btn_continue,button,btn_continue_normal.png,btn_continue_hover.png,btn_continue_pressed.png,400,380,200,60,10
+3,btn_settings,button,btn_settings_normal.png,btn_settings_hover.png,btn_settings_pressed.png,400,460,200,60,10
+4,btn_endings,button,btn_endings_normal.png,btn_endings_hover.png,btn_endings_pressed.png,400,540,200,60,10
+5,btn_rock,button,btn_rock_normal.png,btn_rock_hover.png,btn_rock_pressed.png,150,400,150,150,10
+6,btn_scissors,button,btn_scissors_normal.png,btn_scissors_hover.png,btn_scissors_pressed.png,400,400,150,150,10
+7,btn_paper,button,btn_paper_normal.png,btn_paper_hover.png,btn_paper_pressed.png,650,400,150,150,10
+8,hud_star_filled,icon,icon_star_filled.png,,,50,20,30,30,20
+9,hud_star_empty,icon,icon_star_empty.png,,,50,20,30,30,20
+10,textbox_bg,panel,textbox_background.png,,,50,550,900,120,5

@@ -1,0 +1,7 @@
+area_id,area_name,x,y,width,height,click_effect,sound_effect,action_type,action_target
+1,dialogue_advance,0,500,1000,200,ripple,se_click.mp3,advance_dialogue,
+2,choice_rock,150,400,150,150,glow,se_select.mp3,select_choice,rock
+3,choice_scissors,400,400,150,150,glow,se_select.mp3,select_choice,scissors
+4,choice_paper,650,400,150,150,glow,se_select.mp3,select_choice,paper
+5,menu_button,950,20,40,40,scale,se_menu_open.mp3,open_menu,
+6,heroine_sprite,600,100,300,500,sparkle,,show_reaction,

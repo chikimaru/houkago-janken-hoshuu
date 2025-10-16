@@ -1,0 +1,12 @@
+setting_id,setting_name,value,unit,description,adjustable
+1,total_rounds,5,回,総勝負回数,true
+2,text_speed_default,50,ms/文字,デフォルトのテキスト表示速度,true
+3,text_speed_fast,20,ms/文字,高速テキスト表示速度,true
+4,text_speed_slow,100,ms/文字,低速テキスト表示速度,true
+5,auto_save_interval,5000,ms,自動セーブ間隔,true
+6,ai_win_rate_base,45,%,AIの基本勝率（プレイヤー有利設定）,true
+7,ai_win_rate_streak,55,%,連勝中のAI勝率（やや強化）,true
+8,animation_fade_duration,300,ms,フェードアニメーション時間,true
+9,dialogue_advance_delay,100,ms,会話送り遅延時間,true
+10,result_display_duration,2000,ms,結果表示時間,true
+11,ending_unlock_bonus,100,ポイント,エンディング解放ボーナス,false

@@ -1,0 +1,9 @@
+effect_id,effect_name,particle_image,particle_count,duration_ms,spawn_rate,gravity,opacity_start,opacity_end,trigger_condition
+1,桜の花びら,particle_sakura.png,20,5000,100,0.5,1.0,0.0,title_screen
+2,キラキラ勝利,particle_star.png,30,1500,50,0,1.0,0.0,on_round_win
+3,光の粒子,particle_light.png,15,2000,80,0,0.8,0.0,on_level_up
+4,ハート,particle_heart.png,10,2000,150,-0.3,1.0,0.0,ending_a
+5,紙吹雪,particle_confetti.png,50,3000,60,1.0,1.0,0.0,perfect_victory
+6,落ち葉,particle_leaf.png,10,4000,200,0.8,0.9,0.0,ending_b
+7,ノート紙片,particle_paper.png,8,2500,180,0.7,1.0,0.0,on_teaching
+8,星の軌跡,particle_star_trail.png,5,1000,100,0,1.0,0.0,on_click_choice

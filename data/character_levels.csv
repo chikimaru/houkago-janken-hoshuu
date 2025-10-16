@@ -1,0 +1,6 @@
+level_id,character_id,win_count_min,win_count_max,sprite_suffix,pose_description,default_emotion,status_text
+1,1,0,0,_lv1,腰に手を当てて自信満々,confident,余裕の表情
+2,1,1,1,_lv2,少し前のめり,surprised,興味津々
+3,1,2,3,_lv3,腕を組んで真剣,serious,真剣勝負モード
+4,1,4,4,_lv4,両手で頬を押さえる,frustrated,少し焦り気味
+5,1,5,5,_lv5,両手を前で組んで照れる,blush,完全敗北・尊敬

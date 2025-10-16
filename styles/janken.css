@@ -1,0 +1,151 @@
+/* ジャンケンUIスタイル */
+
+.janken-ui {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: 100%;
+  z-index: 60;
+}
+
+.janken-prompt {
+  font-size: 32px;
+  font-weight: bold;
+  color: #ECF0F1;
+  text-shadow: 3px 3px 6px #000;
+  margin-bottom: 40px;
+  animation: pulse 2s infinite;
+}
+
+.janken-ai-hand {
+  margin-bottom: 30px;
+  font-size: 48px;
+}
+
+.hand-placeholder {
+  font-size: 36px;
+  color: #ECF0F1;
+  text-shadow: 2px 2px 4px #000;
+}
+
+.janken-choices {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.btn-janken {
+  width: 150px;
+  height: 180px;
+  background: linear-gradient(135deg, #34495E, #2C3E50);
+  border: 3px solid #ECF0F1;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.btn-janken:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(52, 152, 219, 0.8);
+  border-color: #3498DB;
+}
+
+.btn-janken:active {
+  transform: scale(0.95);
+}
+
+.btn-janken:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: scale(1);
+}
+
+.janken-hand {
+  font-size: 64px;
+}
+
+.janken-label {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ECF0F1;
+  text-shadow: 1px 1px 2px #000;
+}
+
+/* 結果表示オーバーレイ */
+.result-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+}
+
+.result-text {
+  font-size: 72px;
+  font-weight: bold;
+  color: #ECF0F1;
+  text-shadow: 4px 4px 8px #000;
+  animation: result-appear 0.5s ease-out;
+  margin-bottom: 40px;
+}
+
+.result-text.win {
+  color: #F1C40F;
+  text-shadow: 0 0 30px #F39C12;
+}
+
+.result-text.lose {
+  color: #95A5A6;
+  text-shadow: 0 0 20px #7F8C8D;
+}
+
+.result-text.draw {
+  color: #3498DB;
+  text-shadow: 0 0 20px #2980B9;
+}
+
+.result-hands {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+  justify-content: center;
+}
+
+.result-hand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.hand-label {
+  font-size: 20px;
+  color: #ECF0F1;
+  text-shadow: 2px 2px 4px #000;
+}
+
+.hand-icon {
+  font-size: 72px;
+}
+
+.vs-text {
+  font-size: 36px;
+  font-weight: bold;
+  color: #ECF0F1;
+  text-shadow: 2px 2px 4px #000;
+}

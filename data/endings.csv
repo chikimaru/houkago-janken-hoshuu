@@ -1,0 +1,5 @@
+ending_id,ending_name,win_count_min,win_count_max,title,background_image,bgm_file,cg_image,unlock_bonus
+A,perfect_victory,5,5,Perfect Victory - 完全勝利,bg_ending_a_night_warm.png,bgm_ending_emotional.mp3,cg_ending_a_walking.png,bonus_conversation_1
+B,good_fight,3,4,Good Fight - 善戦の証,bg_ending_b_sunset.png,bgm_ending_warm.mp3,cg_ending_b_profiles.png,bonus_cg_1
+C,never_give_up,1,2,Never Give Up - 諦めない心,bg_ending_c_dim.png,bgm_ending_gentle.mp3,cg_ending_c_notebook.png,bonus_cg_2
+D,try_again,0,0,Try Again - 再挑戦のチャンス,bg_ending_d_night_lonely.png,bgm_ending_comical.mp3,cg_ending_d_collapsed.png,bonus_cg_3

@@ -1,0 +1,9 @@
+pattern_id,round_number,player_streak,ai_strategy,rock_probability,scissors_probability,paper_probability,description
+1,1,0,random,33,33,34,第1回戦・完全ランダム
+2,2,0,random,33,33,34,第2回戦・ランダム
+3,2,1,counter_last,40,30,30,プレイヤー前回の手をカウンター気味
+4,3,0,random,33,33,34,第3回戦・ランダム
+5,3,2,aggressive,30,40,30,連勝中のプレイヤーに対して攻撃的
+6,4,3,serious,35,35,30,本気モード・バランス型
+7,5,4,desperate,40,35,25,最終回・必死のパターン
+8,any,0,encouraging,25,25,50,全敗中のプレイヤーに優しく

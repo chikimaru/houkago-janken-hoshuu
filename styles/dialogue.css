@@ -1,0 +1,70 @@
+/* 会話シーンスタイル */
+
+.dialogue-box {
+  position: absolute;
+  bottom: 20px;
+  left: 50px;
+  width: 900px;
+  min-height: 150px;
+  background: rgba(52, 73, 94, 0.95);
+  border: 2px solid #ECF0F1;
+  border-radius: 10px;
+  padding: 20px;
+  color: #ECF0F1;
+  z-index: 60;
+}
+
+.character-name {
+  font-size: 20px;
+  font-weight: bold;
+  color: #3498DB;
+  margin-bottom: 10px;
+  text-shadow: 1px 1px 2px #000;
+}
+
+.dialogue-text {
+  font-size: 18px;
+  line-height: 1.8;
+  text-shadow: 1px 1px 2px #000;
+  min-height: 60px;
+  white-space: pre-wrap;
+}
+
+.dialogue-controls {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.control-btn {
+  width: 60px;
+  height: 40px;
+  font-size: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid #ECF0F1;
+  border-radius: 5px;
+  color: #ECF0F1;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.control-btn:hover {
+  background: rgba(255, 255, 255, 0.4);
+  transform: scale(1.1);
+}
+
+.control-btn.active {
+  background: rgba(52, 152, 219, 0.6);
+  border-color: #3498DB;
+}
+
+.advance-indicator {
+  position: absolute;
+  right: 20px;
+  bottom: 70px;
+  font-size: 14px;
+  color: #ECF0F1;
+  animation: blink 1.5s infinite;
+}

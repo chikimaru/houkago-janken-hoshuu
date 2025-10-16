@@ -1,0 +1,9 @@
+font_id,usage,font_family,font_size,color,bold,italic,shadow_color,shadow_offset_x,shadow_offset_y
+1,title,Noto Sans JP,48,#ECF0F1,true,false,#2C3E50,2,2
+2,dialogue_name,Noto Sans JP,20,#3498DB,true,false,#000000,1,1
+3,dialogue_text,Noto Sans JP,18,#ECF0F1,false,false,#000000,1,1
+4,button_text,Noto Sans JP,16,#FFFFFF,true,false,#2C3E50,1,1
+5,ending_title,Noto Sans JP,36,#F39C12,true,false,#2C3E50,2,2
+6,ending_text,Noto Sans JP,16,#ECF0F1,false,false,#000000,1,1
+7,hud_text,Noto Sans JP,14,#FFFFFF,true,false,#000000,1,1
+8,menu_text,Noto Sans JP,18,#ECF0F1,false,false,#000000,1,1

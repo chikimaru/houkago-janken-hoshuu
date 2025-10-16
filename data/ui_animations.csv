@@ -1,0 +1,14 @@
+animation_id,target_element,animation_type,duration_ms,easing,delay_ms,loop,trigger_event
+1,btn_start,fade_in,500,ease-in-out,0,false,on_screen_load
+2,btn_continue,fade_in,500,ease-in-out,100,false,on_screen_load
+3,btn_settings,fade_in,500,ease-in-out,200,false,on_screen_load
+4,btn_endings,fade_in,500,ease-in-out,300,false,on_screen_load
+5,heroine_sprite,slide_in_right,800,ease-out,0,false,on_scene_start
+6,dialogue_box,slide_up,600,ease-out,0,false,on_dialogue_start
+7,win_star,scale_bounce,400,bounce,0,false,on_round_win
+8,result_overlay,fade_in,300,ease-in,0,false,on_result_show
+9,btn_rock,hover_scale,200,ease-out,0,false,on_hover
+10,btn_scissors,hover_scale,200,ease-out,0,false,on_hover
+11,btn_paper,hover_scale,200,ease-out,0,false,on_hover
+12,background_cloud,drift_left,30000,linear,0,true,on_screen_load
+13,sakura_petal,fall_random,5000,ease-in,0,true,on_screen_load

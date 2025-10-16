@@ -1,0 +1,9 @@
+icon_id,icon_name,image_file,tooltip_text,position_x,position_y,size,animation_type
+1,win_star,icon_star_gold.png,勝利回数,60,30,30,pulse
+2,lose_mark,icon_cross_gray.png,敗北,100,30,30,none
+3,progress_check,icon_check_green.png,進行中,140,30,30,bounce
+4,menu_icon,icon_menu.png,メニューを開く,950,20,40,none
+5,auto_icon,icon_auto.png,自動送り,800,660,30,none
+6,skip_icon,icon_skip.png,スキップ,850,660,30,none
+7,log_icon,icon_log.png,ログ表示,900,660,30,none
+8,save_icon,icon_save.png,セーブ,700,20,30,pulse_slow

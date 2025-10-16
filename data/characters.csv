@@ -1,0 +1,4 @@
+character_id,character_name,display_name,base_sprite,position_x,position_y,scale,description
+1,heroine,明日香,sprite_asuka_base.png,650,100,1.0,ヒロイン・桜井明日香の基本立ち絵
+2,protagonist,主人公,sprite_protagonist_silhouette.png,150,100,0.8,主人公のシルエット（半透明）
+3,heroine_title,明日香（タイトル用）,sprite_asuka_title.png,700,50,1.2,タイトル画面専用の立ち絵

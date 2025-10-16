@@ -1,0 +1,12 @@
+scene_id,scene_name,background_image,bgm_file,time_of_day,lighting,description
+1,タイトル画面,bg_title_sunset_classroom.png,bgm_title.mp3,夕方,warm,夕暮れの教室、窓の外が橙色
+2,オープニング会話,bg_classroom_afternoon.png,bgm_afternoon.mp3,夕方,bright,放課後の明るい教室
+3,第1回戦,bg_classroom_afternoon.png,bgm_tension_low.mp3,夕方,bright,ジャンケン開始時の教室
+4,第2回戦,bg_classroom_evening.png,bgm_tension_low.mp3,夕方,dimming,少し暗くなり始めた教室
+5,第3回戦,bg_classroom_dusk.png,bgm_tension_mid.mp3,夕暮れ,dim,薄暗くなった教室
+6,第4回戦,bg_classroom_night.png,bgm_tension_mid.mp3,夜,fluorescent_on,蛍光灯が点灯した教室
+7,最終決戦,bg_classroom_night_dramatic.png,bgm_tension_high.mp3,夜,dramatic,劇的な照明の教室
+8,エンディングA,bg_ending_a_night_warm.png,bgm_ending_emotional.mp3,夜,warm_light,温かい雰囲気の夜の教室
+9,エンディングB,bg_ending_b_sunset.png,bgm_ending_warm.mp3,夕暮れ,golden_hour,夕陽が差し込む教室
+10,エンディングC,bg_ending_c_dim.png,bgm_ending_gentle.mp3,夜,soft_light,柔らかい光の教室
+11,エンディングD,bg_ending_d_night_lonely.png,bgm_ending_comical.mp3,夜,cold_light,少し寂しい雰囲気の教室

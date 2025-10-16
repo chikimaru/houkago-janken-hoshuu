@@ -1,0 +1,13 @@
+emotion_id,character_id,emotion_name,sprite_file,face_offset_x,face_offset_y,description
+1,1,smile,sprite_asuka_smile.png,0,0,基本の笑顔
+2,1,blush,sprite_asuka_blush.png,0,0,照れている表情
+3,1,frustrated,sprite_asuka_frustrated.png,0,0,悔しそうな表情
+4,1,serious,sprite_asuka_serious.png,0,0,真剣な表情
+5,1,surprised,sprite_asuka_surprised.png,0,0,驚いた表情
+6,1,teasing,sprite_asuka_teasing.png,0,0,からかうような表情
+7,1,confident,sprite_asuka_confident.png,0,0,自信満々の表情
+8,1,happy,sprite_asuka_happy.png,0,0,喜んでいる表情
+9,1,proud,sprite_asuka_proud.png,0,0,得意げな表情
+10,1,encouraging,sprite_asuka_encouraging.png,0,0,励ましの表情
+11,1,playful,sprite_asuka_playful.png,0,0,遊び心のある表情
+12,1,gentle,sprite_asuka_gentle.png,0,0,優しい表情

@@ -1,0 +1,10 @@
+responsive_id,element_id,screen_width_min,screen_width_max,position_x,position_y,scale,visibility
+1,1,1280,1920,400,300,1.0,visible
+2,1,800,1279,300,250,0.8,visible
+3,1,0,799,200,200,0.6,visible
+4,5,1280,1920,150,400,1.0,visible
+5,5,800,1279,100,350,0.8,visible
+6,5,0,799,50,300,0.6,visible
+7,10,1280,1920,50,550,1.0,visible
+8,10,800,1279,25,500,0.9,visible
+9,10,0,799,10,450,0.8,visible

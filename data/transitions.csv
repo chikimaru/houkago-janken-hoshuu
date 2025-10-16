@@ -1,0 +1,10 @@
+transition_id,from_scene,to_scene,transition_type,duration_ms,easing,overlay_color,sound_effect
+1,title,opening,fade,1000,ease-in-out,#000000,se_page_turn.mp3
+2,opening,round_1,slide_left,800,ease-out,,se_transition.mp3
+3,round_1,round_2,fade,600,ease-in-out,#2C3E50,
+4,round_2,round_3,fade,600,ease-in-out,#2C3E50,
+5,round_3,round_4,fade,600,ease-in-out,#34495E,
+6,round_4,final_round,dramatic_zoom,1000,ease-in,#000000,se_dramatic.mp3
+7,final_round,ending,fade_white,2000,ease-out,#FFFFFF,
+8,any,menu,overlay,400,ease-in-out,#000000AA,se_menu_open.mp3
+9,menu,any,overlay_close,400,ease-in-out,#000000AA,se_menu_close.mp3
